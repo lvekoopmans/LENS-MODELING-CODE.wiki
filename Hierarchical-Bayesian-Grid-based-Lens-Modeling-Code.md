@@ -2,7 +2,7 @@ Welcome to the LENS-MODELING-CODE wiki!
 
 This code allows the gravitational lens modelling of  grid-based data-set (e.g. CCD image).
 
-# Features are:
+# Features v1.0 are:
 
 * Use single CCD data-set with given PSF, weight map (or noise value) and data-mask.
 * Use diagonal covariance matrix build from weight map
